@@ -25,8 +25,7 @@
         {
           "binding": "DB",
           "database_name": "dojo_staging_db",
-          "database_id": "9bbf2fd5-766d-4b3d-9fbe-9f26ae89b7f6",
-          "migrations_dir": "./src/server/db/migrations"
+          "database_id": "585b0b4d-f847-4d99-a84e-07a13012d5fa"
         }
       ]
     },
